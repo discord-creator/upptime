@@ -5,18 +5,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "monito-rss-ambler",
     "status": "down",
-    "uptime": "34.29%",
+    "uptime": "34.27%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
     "time": 192,
-    "timeDay": 163,
-    "timeWeek": 293,
-    "timeMonth": 174,
-    "timeYear": 179,
+    "timeDay": 120,
+    "timeWeek": 290,
+    "timeMonth": 173,
+    "timeYear": 178,
     "dailyMinutesDown": {
-      "2026-12-31": 356,
+      "2027-01-01": 384,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -379,8 +380,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -389,7 +389,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "monito-rss-cord",
     "status": "down",
-    "uptime": "31.17%",
+    "uptime": "31.15%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -400,7 +400,8 @@
     "timeMonth": 0,
     "timeYear": 99,
     "dailyMinutesDown": {
-      "2026-12-31": 356,
+      "2027-01-01": 384,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -763,8 +764,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -773,7 +773,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "monito-rss-music",
     "status": "down",
-    "uptime": "24.98%",
+    "uptime": "24.96%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -784,7 +784,8 @@
     "timeMonth": 0,
     "timeYear": 274,
     "dailyMinutesDown": {
-      "2026-12-31": 356,
+      "2027-01-01": 384,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -1147,8 +1148,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -1157,18 +1157,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "monito-rss-tech",
     "status": "down",
-    "uptime": "36.27%",
+    "uptime": "36.25%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
     "time": 196,
-    "timeDay": 379,
-    "timeWeek": 217,
-    "timeMonth": 165,
-    "timeYear": 184,
+    "timeDay": 116,
+    "timeWeek": 213,
+    "timeMonth": 163,
+    "timeYear": 183,
     "dailyMinutesDown": {
-      "2026-12-31": 357,
+      "2027-01-01": 384,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -1531,8 +1532,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -1541,18 +1541,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "monito-rss-journalism",
     "status": "down",
-    "uptime": "36.28%",
+    "uptime": "36.25%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
     "time": 79,
-    "timeDay": 165,
-    "timeWeek": 200,
-    "timeMonth": 164,
+    "timeDay": 121,
+    "timeWeek": 169,
+    "timeMonth": 163,
     "timeYear": 99,
     "dailyMinutesDown": {
-      "2026-12-31": 357,
+      "2027-01-01": 384,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -1915,8 +1916,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   }
 ]
